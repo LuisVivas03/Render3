@@ -1,3 +1,4 @@
+// Configuracion general de la base de datos PostgreSQL
 // db.js (PostgreSQL - versión completa con creación automática)
 const { Pool } = require('pg');
 
